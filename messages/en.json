@@ -1,0 +1,30 @@
+{
+  "200": {
+    "1":"Success"
+  },
+  "201": {
+    "1":"Created"
+  },
+  "400":{
+    "1":"Bad Request",
+    "2": "phone or pin incorrect"
+  },
+  "401":{
+    "1":"Unauthorized"
+  },
+  "403":{
+    "1":"Forbidden"
+  },
+  "404":{
+    "1":"Data Not Found",
+    "2":"Merchant not found"
+  },
+  "409": {
+    "1":"Conflict",
+    "2": "Merchant already registered"
+  },
+  "500":{
+    "1":"oops something went wrong",
+    "2":"failed to generate token"
+  }
+}

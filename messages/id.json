@@ -1,0 +1,30 @@
+{
+  "200": {
+    "1":"Sukses"
+  },
+  "201": {
+    "1":"Dibuat"
+  },
+  "400":{
+    "1":"Permintaan tidak valid",
+    "2": "telepon atau pin salah"
+  },
+  "401":{
+    "1":"Tidak diizinkan"
+  },
+  "403":{
+    "1":"Dilarang"
+  },
+  "404":{
+    "1":"Data Tidak ditemukan",
+    "2":"Merchant tidak ditemukan"
+  },
+  "409": {
+    "1":"Konflik",
+    "2": "Merchant sudah terdaftar"
+  },
+  "500":{
+    "1":"Oops terjadi kesalahan",
+    "2":"gagal membuat token"
+  }
+}
